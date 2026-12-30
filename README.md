@@ -2,7 +2,7 @@
 
 Checks dental insurance payment files (835) before they are posted. Safe claims are posted. Everything else goes to a person, with the reason and the next step in plain English.
 
-![A payment on screen: one crown was allowed $90 less than this insurer usually allows. The wrong figure is highlighted, next to a chart of the last 12 payments](docs/screen.png)
+![An inbox of claims. The open one is a crown the insurer allowed $90 less for than usual. The wrong figure is highlighted, next to a chart of the last 12 payments](docs/screen.png)
 
 ```bash
 npm install
