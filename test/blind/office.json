@@ -1,0 +1,1075 @@
+{
+ "npi": "1234567893",
+ "claims": [
+  {
+   "control": "HB20012",
+   "last": "Ferraro",
+   "first": "Gina",
+   "date": "2026-08-11",
+   "charge": 18000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D1110",
+     "charge": 11500,
+     "units": 1
+    },
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20020",
+   "last": "Odom",
+   "first": "Travis",
+   "date": "2026-08-13",
+   "charge": 25500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2331",
+     "charge": 25500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20049",
+   "last": "Stroud",
+   "first": "Bettina",
+   "date": "2026-09-14",
+   "charge": 32000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D1110",
+     "charge": 11500,
+     "units": 1
+    },
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    },
+    {
+     "code": "D0330",
+     "charge": 14000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20056",
+   "last": "Quintanilla",
+   "first": "Rafael",
+   "date": "2026-09-16",
+   "charge": 50000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0150",
+     "charge": 11000,
+     "units": 1
+    },
+    {
+     "code": "D0210",
+     "charge": 16500,
+     "units": 1
+    },
+    {
+     "code": "D2391",
+     "charge": 22500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20061",
+   "last": "Prendergast",
+   "first": "Owen",
+   "date": "2026-09-18",
+   "charge": 45000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2391",
+     "charge": 22500,
+     "units": 1
+    },
+    {
+     "code": "D2391",
+     "charge": 22500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20104",
+   "last": "Marchetti",
+   "first": "Dana",
+   "date": "2026-10-05",
+   "charge": 25800,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    },
+    {
+     "code": "D0274",
+     "charge": 7800,
+     "units": 1
+    },
+    {
+     "code": "D1110",
+     "charge": 11500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20117",
+   "last": "Okafor",
+   "first": "Samuel",
+   "date": "2026-10-06",
+   "charge": 51000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2392",
+     "charge": 28500,
+     "units": 1
+    },
+    {
+     "code": "D2391",
+     "charge": 22500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20131",
+   "last": "Vanterpool",
+   "first": "Renee",
+   "date": "2026-10-08",
+   "charge": 135000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20146",
+   "last": "Lindqvist",
+   "first": "Harold",
+   "date": "2026-10-07",
+   "charge": 124000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    },
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    },
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    },
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20158",
+   "last": "Castellanos",
+   "first": "Marisol",
+   "date": "2026-10-09",
+   "charge": 135000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20163",
+   "last": "Whitcombe",
+   "first": "Alan",
+   "date": "2026-10-12",
+   "charge": 17500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2140",
+     "charge": 17500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20170",
+   "last": "Nakagawa",
+   "first": "Emi",
+   "date": "2026-10-12",
+   "charge": 13000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0140",
+     "charge": 9500,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20185",
+   "last": "Fairweather",
+   "first": "Colin",
+   "date": "2026-10-13",
+   "charge": 49500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0140",
+     "charge": 9500,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    },
+    {
+     "code": "D7210",
+     "charge": 36500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20192",
+   "last": "Abernathy",
+   "first": "Joyce",
+   "date": "2026-10-14",
+   "charge": 38000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2393",
+     "charge": 34500,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20206",
+   "last": "Petrosyan",
+   "first": "Armen",
+   "date": "2026-10-14",
+   "charge": 124000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    },
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    },
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    },
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20213",
+   "last": "Delacroix",
+   "first": "Yvette",
+   "date": "2026-10-15",
+   "charge": 167000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    },
+    {
+     "code": "D2950",
+     "charge": 32000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20229",
+   "last": "Thornbury",
+   "first": "Miles",
+   "date": "2026-10-15",
+   "charge": 25500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2331",
+     "charge": 25500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20237",
+   "last": "Ibarra",
+   "first": "Lucia",
+   "date": "2026-10-16",
+   "charge": 135000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20248",
+   "last": "Rasmussen",
+   "first": "Greta",
+   "date": "2026-10-19",
+   "charge": 129500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D3330",
+     "charge": 129500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20255",
+   "last": "Boateng",
+   "first": "Ama",
+   "date": "2026-10-19",
+   "charge": 19800,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    },
+    {
+     "code": "D1120",
+     "charge": 8500,
+     "units": 1
+    },
+    {
+     "code": "D1206",
+     "charge": 4800,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20261",
+   "last": "Hollister",
+   "first": "Wade",
+   "date": "2026-10-20",
+   "charge": 32000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2392",
+     "charge": 28500,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20274",
+   "last": "Eastwick",
+   "first": "Nora",
+   "date": "2026-10-21",
+   "charge": 109500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D3320",
+     "charge": 109500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20282",
+   "last": "Szymanski",
+   "first": "Piotr",
+   "date": "2026-10-22",
+   "charge": 13000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0140",
+     "charge": 9500,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20290",
+   "last": "Galloway",
+   "first": "Tess",
+   "date": "2026-10-22",
+   "charge": 20500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2330",
+     "charge": 20500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20303",
+   "last": "Mbeki",
+   "first": "Thandi",
+   "date": "2026-10-23",
+   "charge": 129500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2750",
+     "charge": 129500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20318",
+   "last": "Silvestri",
+   "first": "Carla",
+   "date": "2026-10-26",
+   "charge": 167000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    },
+    {
+     "code": "D2950",
+     "charge": 32000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20326",
+   "last": "Underhill",
+   "first": "Jasper",
+   "date": "2026-10-27",
+   "charge": 26500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D7140",
+     "charge": 23000,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20334",
+   "last": "Farrokhzad",
+   "first": "Laleh",
+   "date": "2026-10-27",
+   "charge": 43000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2391",
+     "charge": 22500,
+     "units": 1
+    },
+    {
+     "code": "D2330",
+     "charge": 20500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20349",
+   "last": "O'Brien",
+   "first": "Declan",
+   "date": "2026-10-28",
+   "charge": 39000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0150",
+     "charge": 11000,
+     "units": 1
+    },
+    {
+     "code": "D0210",
+     "charge": 16500,
+     "units": 1
+    },
+    {
+     "code": "D1110",
+     "charge": 11500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20352",
+   "last": "Underwood",
+   "first": "Keisha",
+   "date": "2026-10-29",
+   "charge": 18000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D1110",
+     "charge": 11500,
+     "units": 1
+    },
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20365",
+   "last": "De La Cruz",
+   "first": "Mateo",
+   "date": "2026-10-29",
+   "charge": 27200,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D1351",
+     "charge": 6800,
+     "units": 1
+    },
+    {
+     "code": "D1351",
+     "charge": 6800,
+     "units": 1
+    },
+    {
+     "code": "D1351",
+     "charge": 6800,
+     "units": 1
+    },
+    {
+     "code": "D1351",
+     "charge": 6800,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20378",
+   "last": "Bramwell",
+   "first": "Ruth",
+   "date": "2026-11-02",
+   "charge": 129500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D3330",
+     "charge": 129500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20386",
+   "last": "Kowalczyk",
+   "first": "Adam",
+   "date": "2026-11-02",
+   "charge": 167000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    },
+    {
+     "code": "D2950",
+     "charge": 32000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20391",
+   "last": "Achterberg",
+   "first": "Lena",
+   "date": "2026-11-03",
+   "charge": 36500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D7210",
+     "charge": 36500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20404",
+   "last": "Montrose",
+   "first": "Felix",
+   "date": "2026-11-03",
+   "charge": 38000,
+   "inNetwork": false,
+   "lines": [
+    {
+     "code": "D2393",
+     "charge": 34500,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20417",
+   "last": "Winterbourne",
+   "first": "Elsie",
+   "date": "2026-10-28",
+   "charge": 25000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0150",
+     "charge": 11000,
+     "units": 1
+    },
+    {
+     "code": "D0330",
+     "charge": 14000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20420",
+   "last": "Sandoval",
+   "first": "Iris",
+   "date": "2026-11-04",
+   "charge": 28500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2392",
+     "charge": 28500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20433",
+   "last": "Haverford",
+   "first": "Leon",
+   "date": "2026-11-05",
+   "charge": 31800,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    },
+    {
+     "code": "D0274",
+     "charge": 7800,
+     "units": 1
+    },
+    {
+     "code": "D4910",
+     "charge": 17500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20447",
+   "last": "Tsosie",
+   "first": "Marlene",
+   "date": "2026-11-05",
+   "charge": 135000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20452",
+   "last": "Yarborough",
+   "first": "Vince",
+   "date": "2026-11-09",
+   "charge": 18000,
+   "inNetwork": false,
+   "lines": [
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    },
+    {
+     "code": "D1110",
+     "charge": 11500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20466",
+   "last": "Cho",
+   "first": "Min",
+   "date": "2026-11-09",
+   "charge": 129500,
+   "inNetwork": false,
+   "lines": [
+    {
+     "code": "D2750",
+     "charge": 129500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20479",
+   "last": "Pellegrino",
+   "first": "Rosa",
+   "date": "2026-11-10",
+   "charge": 62000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    },
+    {
+     "code": "D4341",
+     "charge": 31000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20485",
+   "last": "Newcombe",
+   "first": "Arthur",
+   "date": "2026-11-10",
+   "charge": 9500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0140",
+     "charge": 9500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20498",
+   "last": "Dufresne",
+   "first": "Claire",
+   "date": "2026-11-11",
+   "charge": 42000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D0150",
+     "charge": 11000,
+     "units": 1
+    },
+    {
+     "code": "D0210",
+     "charge": 16500,
+     "units": 1
+    },
+    {
+     "code": "D1110",
+     "charge": 11500,
+     "units": 1
+    },
+    {
+     "code": "D0230",
+     "charge": 3000,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20503",
+   "last": "Blankenship",
+   "first": "Troy",
+   "date": "2026-11-12",
+   "charge": 138500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2740",
+     "charge": 135000,
+     "units": 1
+    },
+    {
+     "code": "D0220",
+     "charge": 3500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20516",
+   "last": "Ravensdale",
+   "first": "Hugh",
+   "date": "2026-11-13",
+   "charge": 24000,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D4910",
+     "charge": 17500,
+     "units": 1
+    },
+    {
+     "code": "D0120",
+     "charge": 6500,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20524",
+   "last": "Osterman",
+   "first": "Celia",
+   "date": "2026-11-13",
+   "charge": 13600,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D1351",
+     "charge": 6800,
+     "units": 1
+    },
+    {
+     "code": "D1351",
+     "charge": 6800,
+     "units": 1
+    }
+   ]
+  },
+  {
+   "control": "HB20531",
+   "last": "Lachance",
+   "first": "Bruno",
+   "date": "2026-11-17",
+   "charge": 22500,
+   "inNetwork": true,
+   "lines": [
+    {
+     "code": "D2391",
+     "charge": 22500,
+     "units": 1
+    }
+   ]
+  }
+ ],
+ "fees": {
+  "D0120": 3800,
+  "D0140": 5800,
+  "D0150": 6400,
+  "D0210": 9800,
+  "D0220": 2100,
+  "D0230": 1700,
+  "D0274": 4600,
+  "D0330": 8200,
+  "D1110": 7100,
+  "D1120": 5200,
+  "D1206": 2900,
+  "D1351": 4000,
+  "D2140": 9600,
+  "D2150": 12200,
+  "D2330": 11800,
+  "D2331": 14600,
+  "D2391": 13100,
+  "D2392": 16850,
+  "D2393": 20700,
+  "D2740": 84200,
+  "D2750": 80500,
+  "D2791": 69000,
+  "D2950": 18600,
+  "D3320": 68800,
+  "D3330": 82400,
+  "D4341": 18200,
+  "D4910": 10400,
+  "D7140": 12700,
+  "D7210": 21400,
+  "D9110": 8200,
+  "D9230": 4400
+ },
+ "prior": [
+  {
+   "control": "HB20049",
+   "paid": 19100,
+   "writeOff": 12900,
+   "patient": 0,
+   "trace": "000084399150"
+  },
+  {
+   "control": "HB20056",
+   "paid": 26680,
+   "writeOff": 20700,
+   "patient": 2620,
+   "trace": "8826100200233"
+  },
+  {
+   "control": "HB20061",
+   "paid": 20960,
+   "writeOff": 18800,
+   "patient": 5240,
+   "trace": "PLD-5498120"
+  },
+  {
+   "control": "HB20012",
+   "paid": 10900,
+   "writeOff": 7100,
+   "patient": 0,
+   "trace": "000084366021"
+  },
+  {
+   "control": "HB20020",
+   "paid": 11680,
+   "writeOff": 10900,
+   "patient": 2920,
+   "trace": "8826090300118"
+  }
+ ],
+ "seen": [
+  {
+   "payer": "HARBORLINE DENTAL PLAN",
+   "trace": "000084366021"
+  },
+  {
+   "payer": "NORTHWEST MUTUAL SMILES",
+   "trace": "8826090300118"
+  },
+  {
+   "payer": "NORTHWEST MUTUAL SMILES",
+   "trace": "8826100200233"
+  },
+  {
+   "payer": "PIONEER LIFE AND DENTAL",
+   "trace": "PLD-5498120"
+  },
+  {
+   "payer": "HARBORLINE DENTAL PLAN",
+   "trace": "000084399150"
+  },
+  {
+   "payer": "SUMMIT EMPLOYEE DENTAL TRUST",
+   "trace": "CDB260019471"
+  }
+ ],
+ "deposits": {
+  "CDB260019471": 77560,
+  "000084417702": 54240,
+  "8826110500417": 54140,
+  "PLD-5519028": 84280,
+  "CDB260020118": 87320,
+  "000084399150": 19100,
+  "8826111000562": 51040,
+  "EFT7730419": 37210,
+  "CDB260021006": 29180,
+  "000084460913": 49600,
+  "8826111800771": 23700,
+  "EFT7741186": 55920,
+  "PLD-5531902": 50880,
+  "CDB260021734": 37840,
+  "000084502266": 116362,
+  "8826112500904": 39400,
+  "EFT7758840": 9420,
+  "PLD-5540016": 10900,
+  "8826100200233": 26680,
+  "PLD-5498120": 20960,
+  "000084366021": 10900,
+  "8826090300118": 11680
+ }
+}

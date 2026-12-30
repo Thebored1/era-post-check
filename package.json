@@ -1,0 +1,15 @@
+{
+  "name": "era-post-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Checks dental insurance payment files (835) before they are posted.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "demo": "node src/cli.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": { "@electric-sql/pglite": "0.6.4" }
+}

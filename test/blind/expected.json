@@ -1,0 +1,430 @@
+[
+ {
+  "file": "case01.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new. The same trace number was seen before, but from a different payer.",
+  "claims": [
+   {
+    "control": "HB20104",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "Preventive care paid at 100% of the contracted fees; only the contract write-off is taken."
+   },
+   {
+    "control": "HB20117",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Deductible and 20% coinsurance are ordinary patient share; allowed amounts match the contract."
+   },
+   {
+    "control": "HB20131",
+    "index": 3,
+    "safe_to_post": true,
+    "why": "Crown paid at 50% of the contracted fee; the other half is patient coinsurance."
+   }
+  ]
+ },
+ {
+  "file": "case02.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20158",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Refused although sent as status 1: $0 paid, payer wants an attachment (missing X-rays). Send the films, do not write off."
+   },
+   {
+    "control": "HB20146",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Four quadrants at 80% of the contracted fee after a $50 deductible."
+   }
+  ]
+ },
+ {
+  "file": "case03.835",
+  "file_problem": false,
+  "file_why": "Zero-payment remittance: no money moved, so no bank deposit is expected.",
+  "claims": [
+   {
+    "control": "HB20163",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "The whole contracted fee went to the deductible, so $0 paid is correct; the patient owes it."
+   },
+   {
+    "control": "HB20170",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Both lines went to the deductible, so $0 paid is correct; the patient owes the contracted fees."
+   }
+  ]
+ },
+ {
+  "file": "case04.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20192",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Claim denied (status 4): coverage ended before the date of service. Check eligibility or other coverage first."
+   },
+   {
+    "control": "HB20185",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Exam and X-ray at 100%, extraction at 80%; all allowed amounts match the contract."
+   },
+   {
+    "control": "HB20206",
+    "index": 3,
+    "safe_to_post": false,
+    "why": "Partly refused: two of the four quadrants were denied as not necessary, documentation missing. Appeal before writing off."
+   }
+  ]
+ },
+ {
+  "file": "case05.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20229",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "The $50 deductible is taken at claim level instead of on the line; everything balances and matches the contract."
+   },
+   {
+    "control": "HB20213",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Build-up refused as included in the crown (bundled). Needs a decision on appeal before a $320 write-off."
+   },
+   {
+    "control": "HB20237",
+    "index": 3,
+    "safe_to_post": false,
+    "why": "Payer changed the ceramic crown D2740 to a base metal crown D2791 and paid the lower amount."
+   }
+  ]
+ },
+ {
+  "file": "case06.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20248",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Underpaid: root canal allowed at $752.00, contract fee is $824.00."
+   },
+   {
+    "control": "HB20255",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Child preventive visit paid at 100% of the contracted fees."
+   },
+   {
+    "control": "HB20261",
+    "index": 3,
+    "safe_to_post": false,
+    "why": "Underpaid by a few dollars: D2392 allowed at $164.50, contract fee is $168.50."
+   }
+  ]
+ },
+ {
+  "file": "case07.835",
+  "file_problem": true,
+  "file_why": "This payer and trace number were already loaded.",
+  "claims": [
+   {
+    "control": "HB20049",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Already posted from this same payment; posting again would double it."
+   }
+  ]
+ },
+ {
+  "file": "case08.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20056",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Reversal of a payment that is already posted; the old posting has to be taken out by hand together with the correction."
+   },
+   {
+    "control": "HB20056",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Corrected version of a claim already posted (deductible now taken); only valid once the first posting is reversed."
+   },
+   {
+    "control": "HB20274",
+    "index": 3,
+    "safe_to_post": true,
+    "why": "Root canal at 80% of the contracted fee."
+   }
+  ]
+ },
+ {
+  "file": "case09.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20303",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "Crown paid at 50% of the contracted fee."
+   },
+   {
+    "control": "HB20290",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Reversal of a payment this office never posted; there is nothing to reverse. Ask the payer."
+   },
+   {
+    "control": "HB20282",
+    "index": 3,
+    "safe_to_post": true,
+    "why": "A $15 copay is ordinary patient share; allowed amounts match the contract."
+   }
+  ]
+ },
+ {
+  "file": "case10.835",
+  "file_problem": true,
+  "file_why": "No bank deposit found for this payment.",
+  "claims": [
+   {
+    "control": "HB20318",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "Paid correctly as primary and forwarded by the payer to the secondary plan (status 19)."
+   },
+   {
+    "control": "HB20061",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Duplicate payment: this claim was already paid and posted under an earlier payment."
+   }
+  ]
+ },
+ {
+  "file": "case11.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20326",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Claim does not balance: the claim says $30.00 less than its charge minus adjustments and its own lines."
+   },
+   {
+    "control": "HB20334",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Lines do not balance: each is $10.00 off its charge minus adjustments, although the claim total comes out right."
+   }
+  ]
+ },
+ {
+  "file": "case12.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20471",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Claim number not in our system; it looks like a typo of HB20417 (same patient, date and charge). Confirm before posting."
+   },
+   {
+    "control": "HB20349",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Paid at contract; lines come back in another order and the name without its apostrophe, which changes nothing."
+   },
+   {
+    "control": "KP-77310-2",
+    "index": 3,
+    "safe_to_post": false,
+    "why": "Unknown claim number and unknown patient; not ours as far as we can tell."
+   }
+  ]
+ },
+ {
+  "file": "case13.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20365",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "Four sealants at 80% of the contracted fee; the patient is a child on a parent's plan."
+   },
+   {
+    "control": "HB20352",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Wrong patient: the claim number belongs to Keisha Underwood, the payer names Paul Lindgren."
+   }
+  ]
+ },
+ {
+  "file": "case14.835",
+  "file_problem": true,
+  "file_why": "The bank deposit is $100.00 less than the payment amount in the file.",
+  "claims": [
+   {
+    "control": "HB20386",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Pre-treatment estimate, not a payment (status 25)."
+   },
+   {
+    "control": "HB20378",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Root canal at 80% of the contracted fee."
+   }
+  ]
+ },
+ {
+  "file": "case15.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20391",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "The $151.00 contract write-off is put on the patient; this office is in network, so the patient may not be billed for it."
+   },
+   {
+    "control": "HB20404",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Out of network: deductible, coinsurance and the amount above the plan limit are all correctly owed by the patient."
+   },
+   {
+    "control": "HB20420",
+    "index": 3,
+    "safe_to_post": false,
+    "why": "Payer changed the white filling D2392 to a silver filling D2150 and paid the lower amount."
+   }
+  ]
+ },
+ {
+  "file": "case16.835",
+  "file_problem": false,
+  "file_why": "Totals add up, the deposit matches and the file is new.",
+  "claims": [
+   {
+    "control": "HB20433",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "A billed line is missing: the four bitewings (D0274, $78.00) were not answered, and the claim charge is short by that amount."
+   },
+   {
+    "control": "HB20447",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Yearly maximum reached: $184.60 of the plan share moved to the patient. Check the remaining benefit and tell the patient first."
+   }
+  ]
+ },
+ {
+  "file": "case17.835",
+  "file_problem": false,
+  "file_why": "The $71.00 take-back for an older claim and $3.42 interest are explained, and the total matches the deposit.",
+  "claims": [
+   {
+    "control": "HB20452",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "Out of network and paid in full as billed; no adjustments."
+   },
+   {
+    "control": "HB20466",
+    "index": 2,
+    "safe_to_post": true,
+    "why": "Out of network crown: coinsurance and the amount above the plan limit are owed by the patient."
+   },
+   {
+    "control": "HB20479",
+    "index": 3,
+    "safe_to_post": true,
+    "why": "Deductible taken at claim level; lines and claim balance and match the contract."
+   },
+   {
+    "control": "HB20485",
+    "index": 4,
+    "safe_to_post": true,
+    "why": "The whole exam fee went to the deductible, so $0 paid is correct."
+   },
+   {
+    "control": "HB20498",
+    "index": 5,
+    "safe_to_post": true,
+    "why": "Paid at 100% of the contracted fees."
+   }
+  ]
+ },
+ {
+  "file": "case18.835",
+  "file_problem": true,
+  "file_why": "The file lists an $84.00 take-back but the payment was only lowered by $48.00.",
+  "claims": [
+   {
+    "control": "HB20503",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "Crown at 50% and X-ray at 100% of the contracted fees."
+   }
+  ]
+ },
+ {
+  "file": "case19.835",
+  "file_problem": true,
+  "file_why": "The claim payments do not add up to the payment total: $27.00 is unexplained.",
+  "claims": [
+   {
+    "control": "HB20516",
+    "index": 1,
+    "safe_to_post": true,
+    "why": "Periodontal maintenance at 80%, exam at 100% of the contracted fees."
+   },
+   {
+    "control": "HB20524",
+    "index": 2,
+    "safe_to_post": false,
+    "why": "Refused although sent as status 1: $0 paid, sealants not covered at this age. Needs review before billing the patient."
+   }
+  ]
+ },
+ {
+  "file": "case20.835",
+  "file_problem": true,
+  "file_why": "The payment is addressed to another office (different NPI).",
+  "claims": [
+   {
+    "control": "RVD-004418",
+    "index": 1,
+    "safe_to_post": false,
+    "why": "Claim number and patient are not in our system; it belongs to the other office."
+   }
+  ]
+ }
+]
