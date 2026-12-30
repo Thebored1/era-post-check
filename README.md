@@ -2,7 +2,7 @@
 
 Checks dental insurance payment files (835) before they are posted. Safe claims are posted. Everything else goes to a person, with the reason and the next step in plain English.
 
-![Left: a payment with one crown allowed $90 below the usual price. Right: the prices worked out from past payments](docs/screens.png)
+![A payment on screen: one crown was allowed $90 less than this insurer usually allows. The wrong figure is highlighted, next to a chart of the last 12 payments](docs/screen.png)
 
 ```bash
 npm install
@@ -50,3 +50,7 @@ The miss was a procedure that insurer had never paid before. It now needs at lea
 - Yearly maximums, waiting periods and second insurers are not worked out. Second-insurer payments always go to a person.
 - The 835 rules come from public references, not the official X12 guide. Check them against it before real use.
 - It is a demo: one office, one computer, no login. It is not ready for real patient data.
+
+## Licence
+
+MIT. The typeface is Inter, under the SIL Open Font License (`src/fonts/`).

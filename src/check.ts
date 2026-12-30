@@ -20,12 +20,14 @@ export type Context = {
   deposit(trace: string): number | undefined;
 };
 /** hold: must not be posted. review: a person decides. note: worth knowing, does not stop posting. */
-export type Finding = { level: "hold" | "review" | "note"; code: string; text: string; next: string };
+/** where on the statement the problem is, what it should have been, and how much money it is about */
+export type Spot = { line?: string; col?: "code" | "billed" | "allowed" | "paid" | "patient"; want?: number; gap?: number };
+export type Finding = { level: "hold" | "review" | "note"; code: string; text: string; next: string } & Spot;
 export type Split = { paid: number; writeOff: number; patient: number };
 export type Verdict = { claim: EraClaim; split: Split; findings: Finding[]; auto: boolean };
 export type Result = { remit: Remit; findings: Finding[]; claims: Verdict[] };
 
-const F = (level: Finding["level"], code: string, text: string, next: string): Finding => ({ level, code, text, next });
+const F = (level: Finding["level"], code: string, text: string, next: string, spot: Spot = {}): Finding => ({ level, code, text, next, ...spot });
 const sum = <T>(a: T[], f: (x: T) => number) => a.reduce((t, x) => t + f(x), 0);
 const same = (a: string, b: string) => a.normalize("NFKD").replace(/[^a-z]/gi, "").toLowerCase() === b.normalize("NFKD").replace(/[^a-z]/gi, "").toLowerCase();
 
@@ -69,26 +71,26 @@ export function asPayment(l: Line, c: EraClaim, payer: string, date: string | nu
 function lineFindings(l: Line, claim: Claim, c: EraClaim, r: Remit, ctx: Context, out: Finding[]) {
   const bad = refusals(l.adj);
   if (l.billedCode && l.billedCode !== l.code)
-    out.push(F("review", "changed-procedure", `The payer changed ${l.billedCode} to ${l.code} and paid that instead.`, "Compare with the chart. If the original code was right, appeal."));
+    out.push(F("review", "changed-procedure", `The payer changed ${l.billedCode} to ${l.code} and paid that instead.`, "Compare with the chart. If the original code was right, appeal.", { line: l.code, col: "code" }));
   for (const x of bad) {
     const [why, next] = WHY[x.reason] ?? [`reason code ${x.group}-${x.reason}`, "Look up the reason code and decide whether to appeal."];
-    out.push(F("review", l.paid === 0 ? "not-paid" : "part-refused", `${l.code}: ${usd(x.amount)} ${l.paid === 0 ? "was not paid" : "was cut"} because ${why} (${x.group}-${x.reason}).`, next));
+    out.push(F("review", l.paid === 0 ? "not-paid" : "part-refused", `${l.code}: ${usd(x.amount)} ${l.paid === 0 ? "was not paid" : "was cut"} because ${why} (${x.group}-${x.reason}).`, next, { line: l.code, col: "paid", gap: x.amount }));
   }
   const pr45 = sum(l.adj.filter((x) => x.group === "PR" && x.reason === "45"), (x) => x.amount);
   if (pr45 && claim.inNetwork)
-    out.push(F("review", "billed-to-patient", `${l.code}: the payer says the patient owes the ${usd(pr45)} above the contract price. In network, the office agreed to write that off.`, "Do not bill the patient for it. Ask the payer to correct it."));
+    out.push(F("review", "billed-to-patient", `${l.code}: the payer says the patient owes the ${usd(pr45)} above the contract price. In network, the office agreed to write that off.`, "Do not bill the patient for it. Ask the payer to correct it.", { line: l.code, col: "patient", gap: pr45, want: sum(l.adj.filter((x) => x.group === "PR" && x.reason !== "45"), (x) => x.amount) }));
   const fee = ctx.fee(l.billedCode && l.billedCode !== l.code ? l.billedCode : l.code);
   if (claim.inNetwork && fee !== undefined && !bad.length) {
     const allowed = l.paid + sum(l.adj.filter((x) => x.group === "PR" && SHARE.has(x.reason)), (x) => x.amount);
     const want = Math.min(fee * l.units, l.charge), short = want - allowed;
     const other = l.adj.some((x) => x.group === "OA" && x.reason === "23");
-    if (!pr45 && !other && short > 0) out.push(F("review", "underpaid", `${l.code}: the payer allowed ${usd(allowed)}. The contract says ${usd(want)}, so it is ${usd(short)} short.`, "Send the payer the fee schedule and ask for the difference."));
-    if (!other && short < 0) out.push(F("review", "overpaid", `${l.code}: the payer allowed ${usd(allowed)}, which is ${usd(-short)} more than the contract.`, "Check the fee schedule. The payer may take this back later."));
+    if (!pr45 && !other && short > 0) out.push(F("review", "underpaid", `${l.code}: the payer allowed ${usd(allowed)}. The contract says ${usd(want)}, so it is ${usd(short)} short.`, "Send the payer the fee schedule and ask for the difference.", { line: l.code, col: "allowed", want, gap: short }));
+    if (!other && short < 0) out.push(F("review", "overpaid", `${l.code}: the payer allowed ${usd(allowed)}, which is ${usd(-short)} more than the contract.`, "Check the fee schedule. The payer may take this back later.", { line: l.code, col: "allowed", want, gap: short }));
   }
   const p = ctx.usual && asPayment(l, c, r.payer, r.date);
   if (!p) return;
   const priced = claim.inNetwork && fee !== undefined, usual = ctx.usual!(p);
-  for (const w of usual.why) if (w.about === "paid" || !priced) out.push(F("review", "unusual", w.text, w.about === "paid" ? "Check the patient's plan. If nothing changed, ask the payer why." : "No contract price is entered for this insurer. Compare with the contract, then ask the payer."));
+  for (const w of usual.why) if (w.about === "paid" || !priced) out.push(F("review", "unusual", w.text, w.about === "paid" ? "Check the patient's plan. If nothing changed, ask the payer why." : "No contract price is entered for this insurer. Compare with the contract, then ask the payer.", { line: l.code, col: w.about, want: w.want, gap: w.want - p[w.about] }));
   if (!priced && usual.say === "cannot-tell") out.push(F("note", "unknown-price", `${l.code}: no contract price is entered, and there are too few past payments from this insurer to check it.`, "Look at the price yourself, or add the contract."));
 }
 
@@ -148,7 +150,7 @@ function checkClaim(c: EraClaim, r: Remit, ctx: Context): Verdict {
       const i = left.findIndex((b) => b.code === (l.billedCode ?? l.code) && b.charge === l.charge), j = i >= 0 ? i : left.findIndex((b) => b.code === (l.billedCode ?? l.code));
       if (j < 0) f.push(F("review", "extra-line", `The payer lists ${l.billedCode ?? l.code}, which the office did not bill.`, "Check the claim that was sent."));
       else {
-        if (left[j].units !== l.units) f.push(F("review", "units", `${l.code}: billed ${left[j].units}, but the payer counted ${l.units}.`, "Check the chart, then ask for the missing units."));
+        if (left[j].units !== l.units) f.push(F("review", "units", `${l.code}: billed ${left[j].units}, but the payer counted ${l.units}.`, "Check the chart, then ask for the missing units.", { line: l.code, col: "code" }));
         left.splice(j, 1);
       }
       lineFindings(l, claim, c, r, ctx, f);

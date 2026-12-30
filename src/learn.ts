@@ -13,7 +13,7 @@ import { usd } from "./x12.ts";
 
 export type Payment = { payer: string; code: string; billed: number; units: number; deductible: number; allowed: number; paid: number; date: string };
 export type Target = "allowed" | "paid";
-export type Verdict = { say: "fits" | "odd" | "cannot-tell"; why: { about: Target; text: string }[] };
+export type Verdict = { say: "fits" | "odd" | "cannot-tell"; why: { about: Target; text: string; want: number }[] };
 type Money = "billed" | "deductible" | "allowed";
 type Place = 0 | 2 | 3 | 5;                              // how much of the code decides the hidden amount: nothing, D2, D27, D2740
 type Node =
@@ -186,7 +186,7 @@ export class Learner {
       const other = rules.slice(1).some((r) => { const o = r.known.get(mark(p, r.sum.at)); return o && value(r.sum.node, p, o.amount) === p[target]; });
       if (other) { unsure = true; continue; }            // another good sum says this is fine
       odd = true;
-      why.push({ about: target, text: this.explain(p, target, best, k, want) });
+      why.push({ about: target, text: this.explain(p, target, best, k, want), want });
     }
     return odd ? { say: "odd", why } : unsure ? { say: "cannot-tell", why: [] } : { say: "fits", why: [] };
   }
